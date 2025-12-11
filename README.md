@@ -1,0 +1,2 @@
+# shapium-modules
+Generated scaffold.
